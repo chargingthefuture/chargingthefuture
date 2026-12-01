@@ -36,4 +36,9 @@ jobs:
           now=$(printf '%s' "$answer" | jq -r '.serviceDetails.plan // "unknown"')
           echo "Instance type is now: $now"
           [ "$now" = "$PLAN" ] || { echo "::error title=Plan did not change::Render reports $now."; exit 1; }
+
+
+
+
+
           
