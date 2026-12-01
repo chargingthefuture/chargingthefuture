@@ -17,4 +17,3 @@ jobs:
       - env:
           RENDER_API_KEY: ${{ secrets.RENDER_API_KEY }}
         run: bash .github/scripts/rebuild-free.sh
-        
