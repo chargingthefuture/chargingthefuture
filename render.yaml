@@ -37,13 +37,12 @@ services:
   # All secrets injected by Infisical → Render Sync. No manual setup required
   # beyond configuring the Render Sync inside Infisical.
   - type: web
-    name: ctf-web
+    name: se-web
     runtime: image
     image:
       url: ghcr.io/chargingthefuture/ctf-web:latest
     region: ohio
-    # Standard (2GB/1CPU) — headroom for a production Next.js app (~159 routes).
-    plan: standard
+    plan: free
     healthCheckPath: /api/health
     envVars:
       # PORT is injected automatically by Render (default 10000) and consumed by
